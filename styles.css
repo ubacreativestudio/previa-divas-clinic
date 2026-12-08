@@ -85,10 +85,11 @@ h1 em,h2 em{font-style:italic;color:var(--gold-deep)}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
 .hero-proof{margin-top:26px;font-size:.95rem;color:rgba(250,246,239,.75)}
 .hero-proof strong{color:var(--gold)}
-.hero-media{position:relative}
+.hero-media{margin-top:8px}
 .hero-media img{border-radius:4px 120px 4px 4px;width:100%;height:520px;object-fit:cover}
+/* Citação ABAIXO da foto, em fluxo normal — texto nunca cobre a imagem */
 .hero-quote{
-  position:absolute;left:-26px;bottom:26px;max-width:280px;
+  margin-top:16px;
   background:var(--cream);color:var(--ink);
   font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;line-height:1.35;
   padding:18px 20px;border-radius:4px;
@@ -252,7 +253,6 @@ h1 em,h2 em{font-style:italic;color:var(--gold-deep)}
 @media (max-width: 900px){
   .hero-grid,.about-grid,.results-grid,.place-grid{grid-template-columns:1fr;gap:36px}
   .hero-media img{height:380px}
-  .hero-quote{left:12px;bottom:12px;max-width:250px}
   .authority-grid{grid-template-columns:repeat(3,1fr);gap:18px}
   .services-grid{grid-template-columns:1fr}
   .service-feature{grid-template-columns:1fr}
